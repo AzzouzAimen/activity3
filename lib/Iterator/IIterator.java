@@ -1,5 +1,9 @@
 public interface IIterator {
-    boolean hasNext();
+    void first();
 
     Object next();
+
+    boolean isDone();
+
+    Object currentItem();
 }

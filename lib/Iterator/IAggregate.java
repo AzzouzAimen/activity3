@@ -1,3 +1,3 @@
-public interface IContainer {
+public interface IAggregate {
     IIterator createIterator();
 }

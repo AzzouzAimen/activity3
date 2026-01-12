@@ -1,20 +1,13 @@
-import java.util.ArrayList;
-import java.util.List;
-
-public abstract class ISubject {
-    private List<IObserver> observers = new ArrayList<>();
-
-    public void attach(IObserver observer) {
-        observers.add(observer);
-    }
-
-    public void detach(IObserver observer) {
-        observers.remove(observer);
-    }
-
-    protected void notifyObservers(String message) {
-        for (IObserver observer : observers) {
-            observer.update(message);
-        }
-    }
+public interface ISubject {
+    void attach(IObserver observer);
+    
+    void detach(IObserver observer);
+    
+    void notify();
+    
+    // TODO: Change return type and arguments based on the problem (e.g., String getState())
+    String getState();
+    
+    // TODO: Change arguments based on the problem (e.g., void setState(String state))
+    void setState(String state);
 }

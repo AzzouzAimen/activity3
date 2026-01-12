@@ -9,14 +9,27 @@ public class ConcreteIterator implements IIterator {
     }
 
     @Override
-    public boolean hasNext() {
-        return position < items.size();
+    public void first() {
+        position = 0;
     }
 
     @Override
     public Object next() {
-        if (this.hasNext()) {
+        if (!isDone()) {
             return items.get(position++);
+        }
+        return null;
+    }
+
+    @Override
+    public boolean isDone() {
+        return position >= items.size();
+    }
+
+    @Override
+    public Object currentItem() {
+        if (!isDone()) {
+            return items.get(position);
         }
         return null;
     }
