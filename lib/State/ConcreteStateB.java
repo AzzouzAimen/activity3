@@ -1,7 +1,7 @@
 public class ConcreteStateB implements IState {
-    private ContextState context;
+    private Context context;
 
-    public ConcreteStateB(ContextState context) {
+    public ConcreteStateB(Context context) {
         this.context = context;
     }
 

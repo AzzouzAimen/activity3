@@ -13,6 +13,6 @@ public class Context {
 
     public void execute() {
         // Delegate the work to the strategy
-        strategy.executeAlgorithm();
+        strategy.executeStrategy();
     }
 }

@@ -3,8 +3,8 @@ public class ConcreteHandlerA extends Handler {
     public void handleRequest(String request) {
         if (request.equals("A")) {
             System.out.println("Handler A processed request: " + request);
-        } else if (nextHandler != null) {
-            nextHandler.handleRequest(request);
+        } else if (successor != null) {
+            successor.handleRequest(request);
         }
     }
 }

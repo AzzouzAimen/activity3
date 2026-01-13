@@ -1,5 +1,5 @@
 public class Receiver {
     public void action() {
-        System.out.println("Receiver is doing the actual work.");
+        System.out.println("Receiver is doing the work.");
     }
 }

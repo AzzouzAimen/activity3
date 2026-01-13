@@ -1,7 +1,8 @@
 public abstract class AbstractProcessor {
 
     // The "Template Method" - usually final so subclasses can't change the workflow
-    public final void process() {
+    //If the Template method should not be overridden by a subclass, it should be declared final.
+    public final void TemplateMethod() {
         step1();
         step2(); // The variable part
         step3();

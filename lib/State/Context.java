@@ -1,8 +1,8 @@
 public class ContextState {
     private IState currentState;
 
-    public ContextState() {
-        // TODO: Set initial state
+    public Context() {
+        // set initial state
         this.currentState = new ConcreteStateA(this);
     }
 

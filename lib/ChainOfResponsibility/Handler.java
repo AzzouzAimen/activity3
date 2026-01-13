@@ -1,8 +1,8 @@
 public abstract class Handler {
-    protected Handler nextHandler;
+    protected Handler successor;
 
-    public void setNext(Handler nextHandler) {
-        this.nextHandler = nextHandler;
+    public void setNext(Handler successor) {
+        this.successor = successor;
     }
 
     public abstract void handleRequest(String request);
